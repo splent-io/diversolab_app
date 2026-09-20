@@ -49,6 +49,19 @@ ENV WORKING_DIR=/workspace
 # never reaches for a docker daemon mid-build.
 ENV SPLENT_CONTAINER=product
 RUN touch /.dockerenv
+# Which git forge the pins resolve against. A feature that is not on PyPI falls
+# back to a git+ install, and the URL for that is built from these. They are
+# empty by default, which keeps the historical github.com behaviour; product:build
+# forwards whatever the workspace has configured. No token travels into the image
+# on purpose, so the repositories the fallback reaches must be readable anonymously.
+ARG SPLENT_FORGE_HOST=""
+ARG SPLENT_FORGE_SSH_HOST=""
+ARG SPLENT_FORGE_SSH_PORT=""
+ARG SPLENT_FORGE_API=""
+ENV SPLENT_FORGE_HOST=${SPLENT_FORGE_HOST}
+ENV SPLENT_FORGE_SSH_HOST=${SPLENT_FORGE_SSH_HOST}
+ENV SPLENT_FORGE_SSH_PORT=${SPLENT_FORGE_SSH_PORT}
+ENV SPLENT_FORGE_API=${SPLENT_FORGE_API}
 RUN splent feature:pip-install
 
 # Compile frontend assets (if package.json exists)
