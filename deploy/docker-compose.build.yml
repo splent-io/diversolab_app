@@ -1,0 +1,9 @@
+services:
+  diversolab_app_web_deploy:
+    image: diversolab_app:0.1.0
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.diversolab_app.prod
+      args:
+        SPLENT_FORGE_HOST: git.splent.io
+        SPLENT_FORGE_SSH_PORT: '2223'
