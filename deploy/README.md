@@ -12,6 +12,8 @@ docker compose up -d
 `docker compose up` refuses to start until these are set in `.env`,
 and names the one that is missing.
 
+- `NGINX_SERVER_NAME`
+- `REDIS_PASSWORD`
 - `AUTODEPLOY_SECRET`
 - `SECRET_KEY`
 - `MARIADB_PASSWORD`
