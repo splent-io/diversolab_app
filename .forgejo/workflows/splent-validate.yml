@@ -1,4 +1,4 @@
-# splent-generated sha256 8c333b6e47b3bb549c71463ac13276bff92d464d43248635c15637415630e53e
+# splent-generated sha256 d8e2c9e533ec3462f2ca7b19d5f88ef36fa00019d290c9a69edbe64c4bab1ab9
 # Written by splent (product:create, product:sync-template --ci). While
 # it stays as written, which the line above records, the commands that
 # change the product's features rewrite it. Once edited it is left
@@ -21,7 +21,7 @@ name: SPLENT validate
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
   workflow_dispatch:
 
@@ -49,9 +49,13 @@ jobs:
       # The runner has no SSH key, so clones go straight to HTTPS.
       SPLENT_CLONE_TRANSPORT: https
     steps:
+      # With the tags. product:build names the image a release published
+      # only for a product with a v* tag, and a checkout of one commit has
+      # none, so the bundle it wrote built the image instead.
       - uses: actions/checkout@v4
         with:
           path: diversolab_app
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
