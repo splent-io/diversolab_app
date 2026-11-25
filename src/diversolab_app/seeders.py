@@ -2,8 +2,9 @@
 
 Features seed what every product of the line shares; what this website says
 about itself lives here. The AboutSeeder below replaces the (empty) seeder of
-splent_feature_about, and the TeamSeeder the sample one of
-splent_feature_team; their images ship in seed_media/ next to this file.
+splent_feature_about, the TeamSeeder the sample one of splent_feature_team,
+and the ToolsSeeder the sample one of splent_feature_tools; their images ship
+in seed_media/ next to this file.
 
 Content migrated from diversolab.us.es: the "About Us" page plus the homepage
 intro blurb, and the "Our values" page (English version), with the Elementor
@@ -19,6 +20,7 @@ from splent_framework.utils.text import slugify
 
 from splent_io.splent_feature_about.models import AboutSection
 from splent_io.splent_feature_team.models import Role, TeamMember
+from splent_io.splent_feature_tools.models import Tool
 
 try:
     from splent_io.splent_feature_media.services import MediaService
@@ -829,3 +831,195 @@ class TeamSeeder(BaseSeeder):
             tm.roles = [roles[m["role"]]]
             objs.append(tm)
         self.seed(objs)
+
+
+# ── Tools ────────────────────────────────────────────────────────────────────
+# The lab's catalogue of variability tools, which splent_feature_tools seeded
+# up to 0.3 and now leaves to the product.
+
+LAB_TOOLS = [
+    {
+        "name": "FLAMAPY",
+        "summary": "FLAMA is a Python-based AAFM (Automated Analysis of Feature "
+        "Models) framework that takes into consideration previous AAFM tool "
+        "designs and enables multi-solver and multi-metamodel support for the "
+        "integration of AAFM tooling on the Python ecosystem.",
+        "website": "https://www.flamapy.org/",
+        "github": "https://github.com/flamapy/",
+        "logo_file": "flamapy.png",
+        "status": "active",
+    },
+    {
+        "name": "FLAMAPY CONF",
+        "summary": "Web application providing tools to perform Interactive "
+        "Configuration of Feature Models defined in UVL and other formats. It "
+        "delegates execution of operations to a web worker that runs Flamapy via "
+        "Pyodide (Python in the browser).",
+        "website": "https://www.flamapy.org/",
+        "github": "https://github.com/flamapy/flamapy.conf",
+        "logo_file": "flamapy-conf.png",
+        "status": "active",
+    },
+    {
+        "name": "FLAMAPY IDE",
+        "summary": "Web application providing tools to perform Automated Analysis "
+        "of Feature Models defined in UVL (Universal Variability Language). It "
+        "delegates execution to a web worker running Flamapy compiled to "
+        "WebAssembly/Pyodide in the browser.",
+        "website": "https://www.flamapy.org/",
+        "github": "https://github.com/flamapy/flamapy-ide",
+        "logo_file": "flamapy-ide.png",
+        "status": "active",
+    },
+    {
+        "name": "UVL",
+        "summary": "UVL (Universal Variability Language) is a textual and formal "
+        "language for modeling variability in software product lines. It allows "
+        "features, relationships (mandatory, optional, alternative) and "
+        "constraints to be described in a clear, readable and automatically "
+        "processable way.",
+        "website": "https://universal-variability-language.github.io/",
+        "github": "https://github.com/universal-variability-language",
+        "logo_file": "uvl.png",
+        "status": "active",
+    },
+    {
+        "name": "PERFORMANCE TRACKER",
+        "summary": "Tool designed to track and compare different aspects of OSS "
+        "repositories to assess their quality regarding performance metrics.",
+        "website": "",
+        "github": "https://github.com/diverso-lab/performance-tracker",
+        "logo_file": "performance-tracker.png",
+        "status": "active",
+    },
+    {
+        "name": "TRANSFORMO",
+        "summary": "Framework to perform migrations between relational databases "
+        "using software product lines, obtaining custom SQL scripts compatible "
+        "with each other.",
+        "website": "",
+        "github": "https://github.com/diverso-lab/transformo",
+        "logo_file": "transformo.png",
+        "status": "prototype",
+    },
+    {
+        "name": "DEPEX",
+        "summary": "Tool to automate the extraction of the dependency graph "
+        "attributed to a software project along with its vulnerabilities, to "
+        "facilitate subsequent automatic analysis in search of security risks.",
+        "website": "",
+        "github": "https://github.com/GermanMT/depex",
+        "logo": "https://github.com/diverso-lab.png",
+        "logo_file": "depex.png",
+        "status": "prototype",
+    },
+    {
+        "name": "WEBSPL",
+        "summary": "Provides an interface for website modeling through different "
+        "technologies, implementing a software product line of WordPress sites "
+        "using an internal feature model. It delegates to FLAMA for feature model "
+        "analysis.",
+        "website": "",
+        "github": "https://github.com/diverso-lab/webspl",
+        "logo_file": "webspl.png",
+        "status": "prototype",
+    },
+    {
+        "name": "FM FACT LABEL",
+        "summary": "Online web-based application that builds a feature-model "
+        "characterization and generates its visualization as a fact label. Offers "
+        "a web form to upload the FM and its metadata; currently UVL and "
+        "FeatureIDE formats are supported.",
+        "website": "",
+        "github": "https://github.com/jmhorcas/fm_characterization",
+        "logo": "https://github.com/diverso-lab.png",
+        "logo_file": "fm-fact-label.png",
+        "status": "prototype",
+    },
+    {
+        "name": "SPL VISUALIZATION",
+        "summary": "An implementation of a software product line (SPL) for the "
+        "visualization design process (VDP) that allows generating customized "
+        "visualizations following the best design practices in data "
+        "visualization.",
+        "website": "",
+        "github": "https://github.com/diverso-lab/spl_visualization_design",
+        "logo_file": "spl-visualization.png",
+        "status": "prototype",
+    },
+    {
+        "name": "FAMA-FW",
+        "summary": "FaMa-FW is a framework for automated analysis of feature models "
+        "integrating some of the most commonly used logic representations and "
+        "solvers proposed in the literature (BDD, SAT and CSP solvers). FaMa is "
+        "the first tool integrating different solvers for automated AAFM.",
+        "website": "",
+        "github": "https://github.com/diverso-lab/FaMA",
+        "logo_file": "fama-fw.png",
+        "status": "other",
+    },
+    {
+        "name": "BETTY",
+        "summary": "BeTTy is an extensible and highly configurable framework "
+        "supporting BEnchmarking and TesTing on the analYses of feature models. "
+        "Written in Java and distributed as a jar file, facilitating integration "
+        "into external projects.",
+        "website": "",
+        "github": "https://github.com/isa-group/BeTTy",
+        "logo_file": "betty.jpg",
+        "status": "other",
+    },
+]
+
+
+def _seed_tool_logo(filename, title=""):
+    """Import a tool's bundled logo; same source key the tools feature's
+    seeder used, so a database seeded before this moved keeps its logos."""
+    if MediaService is None:
+        return ""
+    path = os.path.join(os.path.dirname(__file__), "seed_media", "tools", filename)
+    item = MediaService().import_from_file(
+        path, title=title, source_key="seed://tools/" + filename
+    )
+    return item.url
+
+
+def _tool_slug(name):
+    """The slug the tools feature's seeder gave each tool, so their addresses
+    stay what they were."""
+    return "-".join(name.lower().replace("/", " ").split())
+
+
+def _github_owner_avatar(github_url):
+    """The avatar of a repository's owner on GitHub, a logo to fall back on."""
+    import re
+
+    found = re.match(r"https?://github\.com/([^/]+)", github_url or "")
+    return "https://github.com/{}.png".format(found.group(1)) if found else ""
+
+
+class ToolsSeeder(BaseSeeder):
+    """The lab's tools, in display order."""
+
+    replaces = ("splent_io.splent_feature_tools",)
+
+    def run(self):
+        self.seed(
+            [
+                Tool(
+                    name=t["name"],
+                    slug=_tool_slug(t["name"]),
+                    summary=t["summary"],
+                    description="<p>{}</p>".format(t["summary"]),
+                    github=t["github"],
+                    website=t["website"],
+                    logo=_seed_tool_logo(t["logo_file"], title=t["name"])
+                    or t.get("logo")
+                    or _github_owner_avatar(t["github"]),
+                    status=t["status"],
+                    order=i,
+                    published=True,
+                )
+                for i, t in enumerate(LAB_TOOLS, start=1)
+            ]
+        )
