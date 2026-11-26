@@ -97,6 +97,9 @@ POST_NAV_LABEL = "News"
 POST_INDEX_PATH = "/news"
 SITE_BRAND_MODE = "logo"
 SITE_LOGO_SIZE = "80"
+# The clock of the site and of its scheduled jobs, said here rather than
+# left to the framework's default.
+TIMEZONE = "Europe/Madrid"
 
 [tool.splent.csp]
 cloudflare = ["script-src https://challenges.cloudflare.com", "frame-src https://challenges.cloudflare.com"]
