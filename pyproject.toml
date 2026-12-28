@@ -8,7 +8,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "diversolab_app"
 version = "0.1.2"
-description = "diversolab_app is an app built with SPLENT (https://www.splent.io)"
+description = "The website of the DIVERSO LAB research group, with its team, projects, tools and news."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
