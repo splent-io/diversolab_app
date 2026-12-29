@@ -22,7 +22,7 @@ core = [
 ]
 
 [tool.splent]
-cli_version = "1.21.1"
+cli_version = "1.86.1"
 line = "cms_spl@1.0.0"
 select = [
     "session_redis",
