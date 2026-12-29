@@ -24,33 +24,34 @@ core = [
 [tool.splent]
 cli_version = "1.21.1"
 features = [
-    "splent_io/splent_feature_public@v1.8.0",
-    "splent_io/splent_feature_session_redis@v1.1.2",
+    "splent_io/splent_feature_public@v1.13.0",
+    "splent_io/splent_feature_session_redis@v1.3.1",
     "splent_io/splent_feature_nginx@v1.7.1",
-    "splent_io/splent_feature_wordpress_import@v0.1.0",
-    "splent_io/splent_feature_slider@v0.3.0",
+    "splent_io/splent_feature_wordpress_import@v0.2.0",
+    "splent_io/splent_feature_slider@v0.5.0",
     "splent_io/splent_feature_redis@v1.7.1",
-    "splent_io/splent_feature_partners@v0.4.0",
-    "splent_io/splent_feature_legal@v0.1.2",
-    "splent_io/splent_feature_tools@v0.3.1",
-    "splent_io/splent_feature_projects@v0.2.4",
-    "splent_io/splent_feature_research_projects@v0.3.2",
-    "splent_io/splent_feature_about@v0.3.0",
-    "splent_io/splent_feature_skin_academic@v0.3.0",
-    "splent_io/splent_feature_contact@v0.2.1",
-    "splent_io/splent_feature_map@v0.2.1",
-    "splent_io/splent_feature_post@v0.6.1",
-    "splent_io/splent_feature_media@v0.9.1",
-    "splent_io/splent_feature_comments@v0.2.0",
-    "splent_io/splent_feature_team@v0.4.0",
-    "splent_io/splent_feature_mail@v1.4.4",
-    "splent_io/splent_feature_cloudflare@v0.1.5",
-    "splent_io/splent_feature_careers@v0.1.0",
-    "splent_io/splent_feature_autodeploy@v0.5.1",
-    "splent_io/splent_feature_settings@v0.4.3",
-    "splent_io/splent_feature_theme@v0.13.4",
-    "splent_io/splent_feature_auth@v1.19.4",
-    "splent_io/splent_feature_admin@v1.6.1",
+    "splent_io/splent_feature_partners@v0.9.0",
+    "splent_io/splent_feature_legal@v0.5.1",
+    "splent_io/splent_feature_tools@v0.7.0",
+    "splent_io/splent_feature_projects@v0.6.0",
+    "splent_io/splent_feature_research_projects@v0.5.0",
+    "splent_io/splent_feature_about@v0.6.0",
+    "splent_io/splent_feature_skin_academic@v0.4.0",
+    "splent_io/splent_feature_contact@v0.5.1",
+    "splent_io/splent_feature_map@v0.3.0",
+    "splent_io/splent_feature_post@v0.11.1",
+    "splent_io/splent_feature_media@v0.16.1",
+    "splent_io/splent_feature_comments@v0.5.1",
+    "splent_io/splent_feature_team@v0.13.0",
+    "splent_io/splent_feature_mail@v1.10.1",
+    "splent_io/splent_feature_captcha@v0.3.0",
+    "splent_io/splent_feature_cloudflare@v0.5.0",
+    "splent_io/splent_feature_careers@v0.4.1",
+    "splent_io/splent_feature_autodeploy@v0.6.0",
+    "splent_io/splent_feature_settings@v0.9.0",
+    "splent_io/splent_feature_theme@v0.18.0",
+    "splent_io/splent_feature_auth@v1.30.1",
+    "splent_io/splent_feature_admin@v1.11.0",
 ]
 features_dev = []
 features_prod = []
@@ -80,9 +81,9 @@ branch = "master"
 
 [tool.splent.spl_model]
 mirror = "uvlhub.io"
-doi = "10.5281/zenodo.23301028"
+doi = "10.5281/zenodo.25727215"
 concept_doi = ""
-version = "5"
+version = "6"
 file = "cms_spl.uvl"
 
 [tool.splent.config]
@@ -106,8 +107,8 @@ cloudflare = ["script-src https://challenges.cloudflare.com", "frame-src https:/
 map = ["frame-src https://maps.google.com", "frame-src https://www.google.com"]
 
 [tool.splent.runtime]
-splent_framework = "1.35.0"
-splent_cli = "1.68.0"
+splent_framework = "1.45.0"
+splent_cli = "1.81.0"
 gunicorn = ">=23,<24"
 
 [tool.setuptools.package-dir]
