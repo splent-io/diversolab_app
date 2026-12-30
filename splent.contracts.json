@@ -2,7 +2,7 @@
   "format": 1,
   "features": {
     "splent_feature_public": {
-      "entry": "splent_io/splent_feature_public@v1.13.0",
+      "entry": "splent_io/splent_feature_public@v1.13.1",
       "extensible": {
         "services": [],
         "templates": [
@@ -43,7 +43,7 @@
       }
     },
     "splent_feature_nginx": {
-      "entry": "splent_io/splent_feature_nginx@v1.7.1",
+      "entry": "splent_io/splent_feature_nginx@v1.7.2",
       "extensible": {
         "services": [],
         "templates": [],
@@ -64,7 +64,7 @@
       }
     },
     "splent_feature_wordpress_import": {
-      "entry": "splent_io/splent_feature_wordpress_import@v0.2.1",
+      "entry": "splent_io/splent_feature_wordpress_import@v0.2.2",
       "extensible": {
         "services": [
           "WordpressImportService"
@@ -84,7 +84,7 @@
       }
     },
     "splent_feature_slider": {
-      "entry": "splent_io/splent_feature_slider@v0.5.1",
+      "entry": "splent_io/splent_feature_slider@v0.5.2",
       "extensible": {
         "services": [
           "SliderService"
@@ -105,7 +105,7 @@
       }
     },
     "splent_feature_redis": {
-      "entry": "splent_io/splent_feature_redis@v1.7.1",
+      "entry": "splent_io/splent_feature_redis@v1.7.2",
       "extensible": {
         "services": [],
         "templates": [],
@@ -150,7 +150,7 @@
       }
     },
     "splent_feature_partners": {
-      "entry": "splent_io/splent_feature_partners@v0.10.0",
+      "entry": "splent_io/splent_feature_partners@v0.10.2",
       "extensible": {
         "services": [
           "PartnersService"
@@ -172,7 +172,7 @@
       }
     },
     "splent_feature_legal": {
-      "entry": "splent_io/splent_feature_legal@v0.5.1",
+      "entry": "splent_io/splent_feature_legal@v0.5.4",
       "extensible": {
         "services": [
           "LegalService"
@@ -218,7 +218,7 @@
       }
     },
     "splent_feature_tools": {
-      "entry": "splent_io/splent_feature_tools@v0.7.1",
+      "entry": "splent_io/splent_feature_tools@v0.7.2",
       "extensible": {
         "services": [
           "ToolsService"
@@ -239,7 +239,7 @@
       }
     },
     "splent_feature_projects": {
-      "entry": "splent_io/splent_feature_projects@v0.6.1",
+      "entry": "splent_io/splent_feature_projects@v0.6.2",
       "extensible": {
         "services": [
           "ProjectsService"
@@ -260,7 +260,7 @@
       }
     },
     "splent_feature_research_projects": {
-      "entry": "splent_io/splent_feature_research_projects@v0.5.1",
+      "entry": "splent_io/splent_feature_research_projects@v0.5.2",
       "refinement": {
         "refines": "splent_feature_projects",
         "extends": {
@@ -305,7 +305,7 @@
       }
     },
     "splent_feature_about": {
-      "entry": "splent_io/splent_feature_about@v0.6.1",
+      "entry": "splent_io/splent_feature_about@v0.6.3",
       "extensible": {
         "services": [
           "AboutService"
@@ -337,7 +337,7 @@
       }
     },
     "splent_feature_contact": {
-      "entry": "splent_io/splent_feature_contact@v0.5.2",
+      "entry": "splent_io/splent_feature_contact@v0.5.3",
       "extensible": {
         "services": [
           "ContactService"
@@ -366,7 +366,7 @@
       }
     },
     "splent_feature_map": {
-      "entry": "splent_io/splent_feature_map@v0.3.0",
+      "entry": "splent_io/splent_feature_map@v0.3.1",
       "extensible": {
         "services": [],
         "templates": [
@@ -426,7 +426,7 @@
       }
     },
     "splent_feature_post": {
-      "entry": "splent_io/splent_feature_post@v0.11.2",
+      "entry": "splent_io/splent_feature_post@v0.11.4",
       "extensible": {
         "services": [
           "PostService"
@@ -452,7 +452,7 @@
       }
     },
     "splent_feature_media": {
-      "entry": "splent_io/splent_feature_media@v0.17.0",
+      "entry": "splent_io/splent_feature_media@v0.17.1",
       "extensible": {
         "services": [
           "MediaService"
@@ -546,7 +546,7 @@
       }
     },
     "splent_feature_comments": {
-      "entry": "splent_io/splent_feature_comments@v0.5.1",
+      "entry": "splent_io/splent_feature_comments@v0.5.2",
       "extensible": {
         "services": [
           "CommentsService"
@@ -576,7 +576,7 @@
       }
     },
     "splent_feature_team": {
-      "entry": "splent_io/splent_feature_team@v0.13.1",
+      "entry": "splent_io/splent_feature_team@v0.13.3",
       "extensible": {
         "services": [
           "TeamService"
@@ -614,7 +614,7 @@
       }
     },
     "splent_feature_mail": {
-      "entry": "splent_io/splent_feature_mail@v1.10.1",
+      "entry": "splent_io/splent_feature_mail@v1.10.2",
       "extensible": {
         "services": [
           "MailService"
@@ -757,7 +757,7 @@
       }
     },
     "splent_feature_cloudflare": {
-      "entry": "splent_io/splent_feature_cloudflare@v0.5.0",
+      "entry": "splent_io/splent_feature_cloudflare@v0.5.2",
       "extensible": {
         "services": [
           "CloudflareService"
@@ -786,7 +786,7 @@
       }
     },
     "splent_feature_careers": {
-      "entry": "splent_io/splent_feature_careers@v0.4.1",
+      "entry": "splent_io/splent_feature_careers@v0.4.2",
       "extensible": {
         "services": [
           "CareersService"
@@ -814,7 +814,7 @@
       }
     },
     "splent_feature_autodeploy": {
-      "entry": "splent_io/splent_feature_autodeploy@v0.6.0",
+      "entry": "splent_io/splent_feature_autodeploy@v0.6.1",
       "extensible": {
         "services": [
           "AutodeployService"
@@ -865,7 +865,7 @@
       }
     },
     "splent_feature_settings": {
-      "entry": "splent_io/splent_feature_settings@v0.9.0",
+      "entry": "splent_io/splent_feature_settings@v0.9.1",
       "extensible": {
         "services": [
           "SettingsService"
@@ -884,7 +884,7 @@
       }
     },
     "splent_feature_theme": {
-      "entry": "splent_io/splent_feature_theme@v0.19.0",
+      "entry": "splent_io/splent_feature_theme@v0.20.1",
       "extensible": {
         "services": [],
         "templates": [
@@ -970,7 +970,7 @@
       }
     },
     "splent_feature_auth": {
-      "entry": "splent_io/splent_feature_auth@v1.30.1",
+      "entry": "splent_io/splent_feature_auth@v1.30.2",
       "extensible": {
         "services": [
           "AuthenticationService",
@@ -1157,7 +1157,7 @@
       }
     },
     "splent_feature_admin": {
-      "entry": "splent_io/splent_feature_admin@v1.11.1",
+      "entry": "splent_io/splent_feature_admin@v1.11.2",
       "extensible": {
         "services": [
           "AdminService"

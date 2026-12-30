@@ -1,4 +1,4 @@
-# splent-generated sha256 2e30ebc7307521593ca3788b162da97e508a86851d28356a226727a09278ada7
+# splent-generated sha256 b0ac9ffda1b2316f0d4536118172e2ce735e5a68fa29456ce3d480870b66f413
 # Written by splent (product:create, product:sync-template --ci). While
 # it stays as written, which the line above records, the commands that
 # change the product's features rewrite it. Once edited it is left
@@ -16,7 +16,7 @@ name: SPLENT feature upgrades
 
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 jobs:
