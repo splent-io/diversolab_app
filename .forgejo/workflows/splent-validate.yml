@@ -1,4 +1,4 @@
-# splent-generated sha256 4b5b85b967a2a4fe8664dbc5008fe1c89d3cdd12818d24423f1050d6994277af
+# splent-generated sha256 7bd7194c414f9ccbab8c860dfc03f23eeb57d23b856d805b1cf391dac913796c
 # Written by splent (product:create, product:sync-template --ci). While
 # it stays as written, which the line above records, the commands that
 # change the product's features rewrite it. Once edited it is left
@@ -24,7 +24,7 @@ name: SPLENT validate
 # deploy/README.md is generated, and a change to it still runs them.
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths-ignore: [README.md]
   pull_request:
     paths-ignore: [README.md]

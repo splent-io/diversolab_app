@@ -63,10 +63,6 @@ channels = ["forge", "docker"]
 registries = ["forge"]
 mirrors = ["dockerhub"]
 
-[tool.splent.ci]
-branch = "master"
-
-
 [tool.splent.config]
 SITE_NAME = "DIVERSO LAB"
 SITE_TAGLINE = "International computing research — developing technology to transform Andalucía."
