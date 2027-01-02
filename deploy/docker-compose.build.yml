@@ -1,9 +1,0 @@
-services:
-  diversolab_app_web_deploy:
-    image: diversolab_app:0.3.0
-    build:
-      context: ..
-      dockerfile: docker/Dockerfile.diversolab_app.prod
-      args:
-        SPLENT_FORGE_HOST: git.splent.io
-    pull_policy: build
